@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+seaborn
+jupyter
+nbformat
+nbconvert
+sqlalchemy
+psycopg[binary]
+pymc
+arviz
